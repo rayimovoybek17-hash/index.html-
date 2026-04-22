@@ -1,0 +1,253 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: inherit;
+    font-family: sans-serif;
+    font-family: "Red Hat Display", sans-serif;
+}
+
+.container {
+    max-width: 1028px;
+    margin: 0 auto;
+}
+
+.ota {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.lia {
+    display: flex;
+    gap: 12px;
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    text-align: center;
+
+}
+
+.gff {
+    gap: 14px;
+
+}
+
+.i:hover {
+    border-bottom: 1px solid black;
+    padding-bottom: 20px;
+}
+
+.liaa {
+    gap: 20px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.sa:hover {
+    color: red;
+}
+
+.qq {
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    margin-top: 50px;
+
+}
+
+.ww {
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: 0px;
+
+}
+
+.eeee {
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.64px;
+
+}
+
+.c {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    margin-bottom: 24px;
+}
+
+.t {
+    margin-left: 50px;
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    text-align: right;
+    text-decoration: line-through;
+
+}
+
+.g {
+    font-family: Maison Neue;
+    font-weight: 600;
+    font-style: Demi;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    text-align: right;
+
+}
+
+.v {
+    margin-bottom: 8px;
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    color: #737373;
+
+}
+
+
+
+.rang {
+    background: #514535;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+
+}
+
+.qora {
+    background: #3A3840;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.red {
+    background: #8C7058;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.ye {
+    background: #262525;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.b {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ss {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+
+}
+
+.jj {
+    padding: 6px 8px 6px 8px;
+    margin-top: 8px;
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 1px;
+    text-align: center;
+
+}
+
+.hh {
+    padding: 6px 8px 6px 8px;
+    margin-top: 8px;
+    font-family: Maison Neue;
+    font-weight: 400;
+    font-style: Book;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 1px;
+    text-align: center;
+
+}
+
+.lll {
+    margin-bottom: 37px;
+
+
+}
+.u {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    background: #F5F4F4;
+
+}
+
+.ii {
+    padding-bottom: 20px;
+    align-items: center;
+}
+
+.ee {
+    padding: 18px 268px 18px 15px;
+}
+
+.o {
+    padding-bottom: 10px;
+
+
+}
+
+.p {
+    -moz-transform: translate(-55px, 23px);
+    -webkit-transform: translate(-55px, 23px);
+    -o-transform: translate(-55px, 23px);
+    -ms-transform: translate(-55px, 23px);
+    transform: translate(-55px, 23px);
+}
+
+footer {
+    padding: 30px;
+
+}
